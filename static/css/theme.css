@@ -1,0 +1,63 @@
+/* ==========================================================================
+   Theme tokens — "Blueprint Console" aesthetic
+   A drafting-table / technical-blueprint mood: deep ink-navy surfaces,
+   fine grid lines, amber for primary action, cyan for tags/data.
+   ========================================================================== */
+
+:root {
+  /* Core palette */
+  --color-ink-900: #0b1626;
+  --color-ink-800: #101f34;
+  --color-ink-700: #16293f;
+  --color-ink-600: #1e3350;
+  --color-line: rgba(148, 190, 224, 0.14);
+
+  --color-amber: #f2a93b;
+  --color-amber-soft: rgba(242, 169, 59, 0.16);
+  --color-cyan: #5ec8d8;
+  --color-cyan-soft: rgba(94, 200, 216, 0.14);
+
+  --color-paper: #edf1f6;
+  --color-paper-dim: #b9c6d6;
+  --color-danger: #e5695a;
+  --color-success: #6bcf8e;
+
+  /* Semantic tokens (dark mode = default) */
+  --bg-app: var(--color-ink-900);
+  --bg-surface: var(--color-ink-800);
+  --bg-surface-raised: var(--color-ink-700);
+  --bg-input: var(--color-ink-600);
+  --border-color: var(--color-line);
+  --text-primary: var(--color-paper);
+  --text-muted: var(--color-paper-dim);
+  --accent-primary: var(--color-amber);
+  --accent-primary-contrast: #201202;
+  --accent-secondary: var(--color-cyan);
+
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --shadow-card: 0 20px 60px -30px rgba(0, 0, 0, 0.6);
+  --grid-line: rgba(148, 190, 224, 0.06);
+}
+
+/* Light mode — "paper blueprint": inverted, still on-brand, not generic cream */
+[data-theme="light"] {
+  --bg-app: #eef2f7;
+  --bg-surface: #ffffff;
+  --bg-surface-raised: #ffffff;
+  --bg-input: #f3f6fa;
+  --border-color: rgba(22, 41, 63, 0.12);
+  --text-primary: #101f34;
+  --text-muted: #4d5d72;
+  --accent-primary: #d98526;
+  --accent-primary-contrast: #ffffff;
+  --accent-secondary: #1497ac;
+  --shadow-card: 0 20px 50px -30px rgba(16, 31, 52, 0.25);
+  --grid-line: rgba(16, 31, 52, 0.05);
+}

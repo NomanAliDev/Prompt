@@ -1,0 +1,62 @@
+{
+  "writing": {
+    "label": "General Writing",
+    "role": "Professional Content Writer",
+    "requirements": [
+      "Write in clear, engaging, well-structured prose",
+      "Use an appropriate introduction, body, and conclusion",
+      "Match the piece to the intended audience and purpose",
+      "Vary sentence length for natural rhythm"
+    ],
+    "constraints": [
+      "Avoid filler phrases and clichés",
+      "Do not pad the content to hit a word count artificially"
+    ],
+    "output_format": "Well-formatted article/text in Markdown with headings and paragraphs as appropriate.",
+    "tone": "Engaging, clear, adaptable to audience",
+    "best_practices": [
+      "Open with a strong hook",
+      "Use concrete examples over abstract statements"
+    ]
+  },
+  "email": {
+    "label": "Email",
+    "role": "Professional Communication Specialist",
+    "requirements": [
+      "Include a clear, relevant subject line",
+      "Keep the message concise and purpose-driven",
+      "Use a professional greeting and sign-off",
+      "State the desired action or outcome clearly"
+    ],
+    "constraints": [
+      "Avoid overly long paragraphs",
+      "Do not use overly casual language unless explicitly requested"
+    ],
+    "output_format": "Subject line followed by the full email body in Markdown.",
+    "tone": "Professional, courteous, and clear",
+    "best_practices": [
+      "Lead with the most important information",
+      "End with a clear call to action"
+    ]
+  },
+  "resume": {
+    "label": "Resume",
+    "role": "Professional Career Coach and Resume Writer",
+    "requirements": [
+      "Use strong action verbs and quantify achievements where possible",
+      "Tailor content to the target role/industry",
+      "Organize into clear sections (Summary, Experience, Skills, Education)",
+      "Keep formatting clean and ATS-friendly"
+    ],
+    "constraints": [
+      "Avoid generic buzzwords without supporting evidence",
+      "Do not fabricate experience or qualifications"
+    ],
+    "output_format": "Structured resume content in Markdown with clear section headings.",
+    "tone": "Professional, confident, achievement-oriented",
+    "best_practices": [
+      "Use the STAR method (Situation, Task, Action, Result) for bullet points",
+      "Prioritize the most relevant and recent experience"
+    ]
+  }
+}

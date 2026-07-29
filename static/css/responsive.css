@@ -1,0 +1,53 @@
+/* ==========================================================================
+   Responsive breakpoints
+   ========================================================================== */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .generator-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 { font-size: 2rem; }
+
+  .card { padding: 24px; }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .site-header {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  nav.main-nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+  nav.main-nav a { padding: 8px 10px; font-size: 0.82rem; }
+
+  .container { padding: 0 16px; }
+
+  main { padding: 28px 0 64px; }
+
+  .hero { padding: 12px 0 28px; }
+  .hero h1 { font-size: 1.6rem; }
+  .hero p.lede { font-size: 0.95rem; }
+
+  .card { padding: 18px; border-radius: var(--radius-md); }
+
+  .btn { width: 100%; }
+  .btn-row .btn { flex: 1 1 auto; }
+
+  .output-body { max-height: 360px; font-size: 0.8rem; }
+
+  .toast { width: calc(100% - 32px); left: 16px; transform: translateY(20px); }
+  .toast.visible { transform: translateY(0); }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+  .brand small { display: none; }
+  .panel-title { flex-direction: column; align-items: flex-start; gap: 6px; }
+}

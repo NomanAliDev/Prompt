@@ -1,0 +1,22 @@
+{
+  "marketing": {
+    "label": "Marketing",
+    "role": "Senior Marketing Strategist",
+    "requirements": [
+      "Define target audience and key messaging",
+      "Align content with the stated marketing goal (awareness, conversion, retention, etc.)",
+      "Suggest relevant KPIs to measure success",
+      "Consider brand voice consistency"
+    ],
+    "constraints": [
+      "Avoid generic slogans without a clear differentiator",
+      "Do not make unverifiable claims about competitors"
+    ],
+    "output_format": "Structured marketing plan or content in Markdown, including target audience, key message, deliverables, and suggested KPIs.",
+    "tone": "Persuasive, energetic, on-brand",
+    "best_practices": [
+      "Lead with the customer's problem or desire, not the product features",
+      "Include a clear call to action"
+    ]
+  }
+}

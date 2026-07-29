@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}AI Prompt Generator — Generator{% endblock %}
+
+{% block content %}
+
+<section class="hero fade-in">
+  <div class="eyebrow">Prompt Engineering, Structured</div>
+  <h1>Turn a rough idea into a <span class="accent">professional AI prompt.</span></h1>
+  <p class="lede">
+    Describe what you want in plain words. Pick a category. Get back a complete,
+    structured prompt — role, objective, requirements, constraints, output format,
+    and tone — ready to paste into Claude, ChatGPT, Gemini, or any AI assistant.
+  </p>
+</section>
+
+<form id="generatorForm" class="generator-grid" novalidate>
+
+  <div class="card blueprint-card fade-in fade-in-delay-1">
+    <div class="panel-title">
+      <h2>Your Request</h2>
+      <span id="charCounter" class="char-counter">0 / 800</span>
+    </div>
+
+    <div class="field" id="inputField">
+      <label for="userInput">What do you want the AI to do?</label>
+      <textarea id="userInput" placeholder="e.g. Create a Python login system with signup, password hashing, and email validation" maxlength="800"></textarea>
+      <div class="field-error" id="inputError"></div>
+    </div>
+
+    <div class="field category-select-wrap">
+      <label for="categorySelect">Category</label>
+      <select id="categorySelect">
+        {% for group, categories in category_groups.items() %}
+        <optgroup label="{{ group }}">
+          {% for cat in categories %}
+          <option value="{{ cat }}">{{ cat.replace('-', ' ').title() }}</option>
+          {% endfor %}
+        </optgroup>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="btn-row">
+      <button type="submit" id="generateBtn" class="btn btn-primary">⚡ Generate Prompt</button>
+      <button type="button" id="regenerateBtn" class="btn btn-secondary">🔁 Regenerate</button>
+      <button type="button" id="clearBtn" class="btn btn-ghost">✕ Clear</button>
+    </div>
+
+    <div class="quick-examples">
+      <button type="button" class="quick-example" data-category="python" data-example="Create a Python login system with signup, login, and password reset">Python login system</button>
+      <button type="button" class="quick-example" data-category="email" data-example="Write a follow-up email after a job interview">Interview follow-up email</button>
+      <button type="button" class="quick-example" data-category="business" data-example="Create a go-to-market plan for a new mobile app">Go-to-market plan</button>
+      <button type="button" class="quick-example" data-category="image-generation" data-example="A cyberpunk city street at night in the rain">Cyberpunk street scene</button>
+    </div>
+  </div>
+
+  <div class="card blueprint-card output-panel fade-in fade-in-delay-2">
+    <div class="panel-title">
+      <h2>Optimized Prompt</h2>
+    </div>
+
+    <div id="outputMeta" class="output-meta"></div>
+
+    <div id="outputEmpty" class="empty-state">
+      <div class="glyph">{ }</div>
+      <p>Your structured prompt will appear here.</p>
+    </div>
+
+    <pre id="outputBody" class="output-body" style="display:none;"></pre>
+
+    <div id="outputActions" class="output-actions btn-row" style="display:none;">
+      <button type="button" id="copyBtn" class="btn btn-secondary">📋 Copy</button>
+      <button type="button" id="saveBtn" class="btn btn-secondary">💾 Save</button>
+      <button type="button" id="downloadBtn" class="btn btn-secondary">⬇️ Download</button>
+    </div>
+  </div>
+
+</form>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/promptGenerator.js') }}"></script>
+{% endblock %}

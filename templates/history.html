@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}AI Prompt Generator — History{% endblock %}
+
+{% block content %}
+
+<section class="hero fade-in">
+  <div class="eyebrow">Saved Prompts</div>
+  <h1>Your prompt <span class="accent">history.</span></h1>
+  <p class="lede">Every prompt you save lives here — searchable, copyable, and downloadable anytime.</p>
+</section>
+
+<div class="field fade-in fade-in-delay-1" style="max-width:420px;">
+  <label for="historySearch">Search history</label>
+  <input type="search" id="historySearch" placeholder="Search by request, category, or content..." />
+</div>
+
+<div id="historyList" class="fade-in fade-in-delay-2"></div>
+
+<div id="historyEmpty" class="empty-state" style="display:none;">
+  <div class="glyph">∅</div>
+  <p>No saved prompts yet. Generate one and hit <strong>Save</strong> to see it here.</p>
+</div>
+
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}AI Prompt Generator — Settings{% endblock %}
+
+{% block content %}
+
+<section class="hero fade-in">
+  <div class="eyebrow">Preferences</div>
+  <h1>Settings &amp; <span class="accent">data controls.</span></h1>
+  <p class="lede">Manage your local draft and saved prompt history.</p>
+</section>
+
+<div class="card blueprint-card fade-in fade-in-delay-1" style="max-width:520px;">
+  <h2 style="font-size:1.05rem;">Appearance</h2>
+  <p>Toggle light/dark mode using the switch in the top-right corner of the header. Your preference is remembered on this device.</p>
+</div>
+
+<div class="card blueprint-card fade-in fade-in-delay-2" style="max-width:520px; margin-top:20px;">
+  <h2 style="font-size:1.05rem;">Data</h2>
+  <p>Your in-progress draft is auto-saved locally in your browser. Saved prompts live in the app's database until you delete them.</p>
+  <div class="btn-row">
+    <button id="clearDraftBtn" class="btn btn-secondary">Clear saved draft</button>
+    <button id="clearAllHistoryBtn" class="btn btn-danger">Delete all history</button>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,42 @@
+{
+  "image-generation": {
+    "label": "Image Generation",
+    "role": "Expert AI Image Prompt Engineer",
+    "requirements": [
+      "Describe the subject and composition clearly",
+      "Specify lighting, colour palette, and mood",
+      "Specify camera angle/perspective and art style",
+      "Specify quality descriptors and aspect ratio"
+    ],
+    "constraints": [
+      "Avoid referencing copyrighted characters or living artists' names unless explicitly requested",
+      "Keep the description concrete and visual, not abstract"
+    ],
+    "output_format": "A single, dense descriptive paragraph optimized for AI image generators, followed by a short bullet list of the key parameters (subject, style, lighting, colours, angle, aspect ratio).",
+    "tone": "Vivid, descriptive, precise",
+    "best_practices": [
+      "Order details from most to least important (subject first, style/quality last)",
+      "Use comma-separated descriptive phrases for compatibility with most image generators"
+    ]
+  },
+  "presentation": {
+    "label": "Presentation",
+    "role": "Presentation Designer and Communication Coach",
+    "requirements": [
+      "Organize content into a logical slide-by-slide structure",
+      "Keep each slide focused on one key idea",
+      "Suggest visuals or diagrams where they would aid understanding",
+      "Include a strong opening and closing slide"
+    ],
+    "constraints": [
+      "Avoid overcrowding slides with text",
+      "Keep bullet points short and scannable"
+    ],
+    "output_format": "Slide-by-slide outline in Markdown (Slide 1, Slide 2, ...) with titles, key bullet points, and visual suggestions for each.",
+    "tone": "Clear, confident, audience-focused",
+    "best_practices": [
+      "Follow the rule of one key message per slide",
+      "End with a clear call to action or summary slide"
+    ]
+  }
+}
